@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: backend-config
+  namespace: notes-app
+data:
+  DATABASE_HOST: "db"
+  DATABASE_PORT: "3306"
+  DATABASE_DB: "notesdb"
+  DATABASE_USER: "notesuser"
+  PORT: "8080"
